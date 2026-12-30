@@ -1,0 +1,604 @@
+{
+ "NbC_q3/isig3": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 4,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 162,
+  "W_sum": 0.002652460749167797,
+  "lam_sum": 1.8268253318068566e-06,
+  "W_exact": [
+   0.274,
+   0.726
+  ],
+  "W_approx": [
+   0.278,
+   0.722
+  ],
+  "eta_exact": [
+   0.745,
+   0.255
+  ],
+  "eta_approx": [
+   0.749,
+   0.251
+  ],
+  "lam_exact": [
+   0.784,
+   0.216
+  ],
+  "lam_approx": [
+   0.781,
+   0.219
+  ],
+  "overlap": [
+   0.062,
+   0.062
+  ],
+  "eta_total_ratio": 1.01,
+  "sum_rule": 1.0
+ },
+ "NbC_q3/isig4": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 4,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 162,
+  "W_sum": 0.0021464286678486277,
+  "lam_sum": 1.459963469802151e-06,
+  "W_exact": [
+   0.273,
+   0.727
+  ],
+  "W_approx": [
+   0.273,
+   0.727
+  ],
+  "eta_exact": [
+   0.743,
+   0.257
+  ],
+  "eta_approx": [
+   0.744,
+   0.256
+  ],
+  "lam_exact": [
+   0.787,
+   0.213
+  ],
+  "lam_approx": [
+   0.777,
+   0.223
+  ],
+  "overlap": [
+   0.061,
+   0.061
+  ],
+  "eta_total_ratio": 1.001,
+  "sum_rule": 1.0
+ },
+ "NbC_q3/isig5": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 4,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 162,
+  "W_sum": 0.0019197766198149236,
+  "lam_sum": 1.2839299241677125e-06,
+  "W_exact": [
+   0.269,
+   0.731
+  ],
+  "W_approx": [
+   0.266,
+   0.734
+  ],
+  "eta_exact": [
+   0.74,
+   0.26
+  ],
+  "eta_approx": [
+   0.737,
+   0.263
+  ],
+  "lam_exact": [
+   0.786,
+   0.214
+  ],
+  "lam_approx": [
+   0.77,
+   0.23
+  ],
+  "overlap": [
+   0.061,
+   0.061
+  ],
+  "eta_total_ratio": 0.993,
+  "sum_rule": 1.0
+ },
+ "NbC_q3/isig6": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 4,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 162,
+  "W_sum": 0.0018310639683481815,
+  "lam_sum": 1.2038497420427138e-06,
+  "W_exact": [
+   0.264,
+   0.736
+  ],
+  "W_approx": [
+   0.259,
+   0.741
+  ],
+  "eta_exact": [
+   0.735,
+   0.265
+  ],
+  "eta_approx": [
+   0.73,
+   0.27
+  ],
+  "lam_exact": [
+   0.784,
+   0.216
+  ],
+  "lam_approx": [
+   0.764,
+   0.236
+  ],
+  "overlap": [
+   0.061,
+   0.061
+  ],
+  "eta_total_ratio": 0.988,
+  "sum_rule": 1.0
+ },
+ "NbC_q4/isig3": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 384,
+  "W_sum": 0.004348311167610651,
+  "lam_sum": 2.6708860229074684e-06,
+  "W_exact": [
+   0.258,
+   0.742
+  ],
+  "W_approx": [
+   0.236,
+   0.764
+  ],
+  "eta_exact": [
+   0.729,
+   0.271
+  ],
+  "eta_approx": [
+   0.705,
+   0.295
+  ],
+  "lam_exact": [
+   0.801,
+   0.199
+  ],
+  "lam_approx": [
+   0.752,
+   0.248
+  ],
+  "overlap": [
+   0.065,
+   0.065
+  ],
+  "eta_total_ratio": 0.946,
+  "sum_rule": 1.0
+ },
+ "NbC_q4/isig4": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 384,
+  "W_sum": 0.004245001658021516,
+  "lam_sum": 2.6052110432991115e-06,
+  "W_exact": [
+   0.257,
+   0.743
+  ],
+  "W_approx": [
+   0.235,
+   0.765
+  ],
+  "eta_exact": [
+   0.728,
+   0.272
+  ],
+  "eta_approx": [
+   0.704,
+   0.296
+  ],
+  "lam_exact": [
+   0.8,
+   0.2
+  ],
+  "lam_approx": [
+   0.75,
+   0.25
+  ],
+  "overlap": [
+   0.066,
+   0.066
+  ],
+  "eta_total_ratio": 0.945,
+  "sum_rule": 1.0
+ },
+ "NbC_q4/isig5": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 384,
+  "W_sum": 0.004239946499018256,
+  "lam_sum": 2.604456846812008e-06,
+  "W_exact": [
+   0.257,
+   0.743
+  ],
+  "W_approx": [
+   0.235,
+   0.765
+  ],
+  "eta_exact": [
+   0.728,
+   0.272
+  ],
+  "eta_approx": [
+   0.704,
+   0.296
+  ],
+  "lam_exact": [
+   0.799,
+   0.201
+  ],
+  "lam_approx": [
+   0.75,
+   0.25
+  ],
+  "overlap": [
+   0.067,
+   0.067
+  ],
+  "eta_total_ratio": 0.946,
+  "sum_rule": 1.0
+ },
+ "NbC_q4/isig6": {
+  "elements": [
+   "Nb",
+   "C"
+  ],
+  "mass_ratio": 7.74,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 384,
+  "W_sum": 0.004262883177025236,
+  "lam_sum": 2.6187492323535608e-06,
+  "W_exact": [
+   0.257,
+   0.743
+  ],
+  "W_approx": [
+   0.235,
+   0.765
+  ],
+  "eta_exact": [
+   0.728,
+   0.272
+  ],
+  "eta_approx": [
+   0.704,
+   0.296
+  ],
+  "lam_exact": [
+   0.798,
+   0.202
+  ],
+  "lam_approx": [
+   0.75,
+   0.25
+  ],
+  "overlap": [
+   0.067,
+   0.067
+  ],
+  "eta_total_ratio": 0.947,
+  "sum_rule": 1.0
+ },
+ "MgB2/isig3": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 432,
+  "W_sum": 0.008095984257662815,
+  "lam_sum": 1.6862817691852873e-06,
+  "W_exact": [
+   0.022,
+   0.978
+  ],
+  "W_approx": [
+   0.037,
+   0.963
+  ],
+  "eta_exact": [
+   0.049,
+   0.951
+  ],
+  "eta_approx": [
+   0.079,
+   0.921
+  ],
+  "lam_exact": [
+   0.066,
+   0.934
+  ],
+  "lam_approx": [
+   0.105,
+   0.895
+  ],
+  "overlap": [
+   0.121,
+   0.121
+  ],
+  "eta_total_ratio": 1.018,
+  "sum_rule": 1.0
+ },
+ "MgB2/isig4": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 432,
+  "W_sum": 0.007614692698131067,
+  "lam_sum": 1.5884101308646764e-06,
+  "W_exact": [
+   0.023,
+   0.977
+  ],
+  "W_approx": [
+   0.038,
+   0.962
+  ],
+  "eta_exact": [
+   0.05,
+   0.95
+  ],
+  "eta_approx": [
+   0.081,
+   0.919
+  ],
+  "lam_exact": [
+   0.067,
+   0.933
+  ],
+  "lam_approx": [
+   0.107,
+   0.893
+  ],
+  "overlap": [
+   0.124,
+   0.124
+  ],
+  "eta_total_ratio": 1.018,
+  "sum_rule": 1.0
+ },
+ "MgB2/isig5": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 432,
+  "W_sum": 0.007183657324080771,
+  "lam_sum": 1.49960187801431e-06,
+  "W_exact": [
+   0.024,
+   0.976
+  ],
+  "W_approx": [
+   0.039,
+   0.961
+  ],
+  "eta_exact": [
+   0.051,
+   0.949
+  ],
+  "eta_approx": [
+   0.083,
+   0.917
+  ],
+  "lam_exact": [
+   0.067,
+   0.933
+  ],
+  "lam_approx": [
+   0.109,
+   0.891
+  ],
+  "overlap": [
+   0.128,
+   0.128
+  ],
+  "eta_total_ratio": 1.018,
+  "sum_rule": 1.0
+ },
+ "MgB2/isig6": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 8,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 432,
+  "W_sum": 0.006790156827319096,
+  "lam_sum": 1.4180728793792107e-06,
+  "W_exact": [
+   0.024,
+   0.976
+  ],
+  "W_approx": [
+   0.039,
+   0.961
+  ],
+  "eta_exact": [
+   0.052,
+   0.948
+  ],
+  "eta_approx": [
+   0.085,
+   0.915
+  ],
+  "lam_exact": [
+   0.068,
+   0.932
+  ],
+  "lam_approx": [
+   0.112,
+   0.888
+  ],
+  "overlap": [
+   0.131,
+   0.131
+  ],
+  "eta_total_ratio": 1.019,
+  "sum_rule": 1.0
+ },
+ "MgB2_k16_q1-3": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 3,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 81,
+  "W_sum": 0.0038321546641957014,
+  "lam_sum": 8.165613176241116e-07,
+  "W_exact": [
+   0.014,
+   0.986
+  ],
+  "W_approx": [
+   0.016,
+   0.984
+  ],
+  "eta_exact": [
+   0.032,
+   0.968
+  ],
+  "eta_approx": [
+   0.036,
+   0.964
+  ],
+  "lam_exact": [
+   0.045,
+   0.955
+  ],
+  "lam_approx": [
+   0.062,
+   0.938
+  ],
+  "overlap": [
+   0.089,
+   0.089
+  ],
+  "eta_total_ratio": 1.002,
+  "sum_rule": 1.0
+ },
+ "MgB2_k12_q1-3": {
+  "elements": [
+   "Mg",
+   "B"
+  ],
+  "mass_ratio": 2.25,
+  "nq": 3,
+  "missing_q": 0,
+  "imaginary": 0,
+  "modes": 81,
+  "W_sum": 0.00378442536987234,
+  "lam_sum": 8.252308802049373e-07,
+  "W_exact": [
+   0.013,
+   0.987
+  ],
+  "W_approx": [
+   0.017,
+   0.983
+  ],
+  "eta_exact": [
+   0.029,
+   0.971
+  ],
+  "eta_approx": [
+   0.037,
+   0.963
+  ],
+  "lam_exact": [
+   0.041,
+   0.959
+  ],
+  "lam_approx": [
+   0.06,
+   0.94
+  ],
+  "overlap": [
+   0.086,
+   0.086
+  ],
+  "eta_total_ratio": 1.005,
+  "sum_rule": 1.0
+ }
+}
